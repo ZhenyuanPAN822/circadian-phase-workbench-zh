@@ -53,9 +53,9 @@ def generate_protocol(start_date, current_dlmo, direction, magnitude_hours, days
             avoid_start_h = (current_dlmo - 2.0 - cumulative_shift) % 24
             avoid_end_h = (current_dlmo + 0.5 - cumulative_shift) % 24
             rationale = (
-                f"Day {i+1}: shift earlier by {shift_today:.1f}h. "
-                f"Bright light at {_h_str(bright_start_h)} (post-DLMO+7h) advances phase (Khalsa 2003). "
-                f"Avoid light at {_h_str(avoid_start_h)} (pre-DLMO) prevents further phase delay."
+                f"第 {i+1} 天:将相位提前 {shift_today:.1f} 小时。"
+                f"在 {_h_str(bright_start_h)}(DLMO 后 7 小时)接受亮光以提前相位(Khalsa 2003)。"
+                f"在 {_h_str(avoid_start_h)}(DLMO 之前)避光,防止相位继续推迟。"
             )
         elif direction == "DELAY":
             # Bright light pre-DLMO (DLMO -2h to DLMO+1h) delays phase (Khalsa 2003).
@@ -65,9 +65,9 @@ def generate_protocol(start_date, current_dlmo, direction, magnitude_hours, days
             avoid_start_h = (current_dlmo + 7.0 + cumulative_shift) % 24
             avoid_end_h = (current_dlmo + 9.0 + cumulative_shift) % 24
             rationale = (
-                f"Day {i+1}: shift later by {shift_today:.1f}h. "
-                f"Bright light at {_h_str(bright_start_h)} (pre-DLMO) delays phase (Khalsa 2003). "
-                f"Avoid light at {_h_str(avoid_start_h)} (post-DLMO+7h) prevents premature phase advance."
+                f"第 {i+1} 天:将相位推迟 {shift_today:.1f} 小时。"
+                f"在 {_h_str(bright_start_h)}(DLMO 之前)接受亮光以推迟相位(Khalsa 2003)。"
+                f"在 {_h_str(avoid_start_h)}(DLMO 后 7 小时)避光,防止相位过早提前。"
             )
         else:
             # Minimal-adjustment: daylight bright (DLMO + 9h to DLMO + 17h roughly = morning to mid-afternoon).
@@ -77,9 +77,9 @@ def generate_protocol(start_date, current_dlmo, direction, magnitude_hours, days
             avoid_start_h = (current_dlmo - 1.5) % 24
             avoid_end_h = (current_dlmo + 0.5) % 24
             rationale = (
-                f"Day {i+1}: minimal adjustment. "
-                f"Bright light during daylight ({_h_str(bright_start_h)}-{_h_str(bright_end_h)}) and "
-                f"avoid light pre-bedtime around DLMO (Burgess 2003)."
+                f"第 {i+1} 天:无需大幅调整。"
+                f"白天接受亮光({_h_str(bright_start_h)}-{_h_str(bright_end_h)}),"
+                f"睡前在 DLMO 附近避光(Burgess 2003)。"
             )
         out.append(ProtocolDay(
             date=date_str,

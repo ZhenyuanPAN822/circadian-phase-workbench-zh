@@ -36,7 +36,7 @@ def test_generate_protocol_advance_5_days():
     for d in days:
         assert d.bright_blocks
         assert d.avoid_blocks
-        assert "shift earlier" in d.rationale or "minimal" in d.rationale
+        assert "提前" in d.rationale or "无需大幅调整" in d.rationale
 
 
 def test_generate_protocol_delay_5_days():
@@ -50,7 +50,7 @@ def test_generate_protocol_delay_5_days():
     )
     assert len(days) == 5
     for d in days:
-        assert "shift later" in d.rationale or "minimal" in d.rationale
+        assert "推迟" in d.rationale or "无需大幅调整" in d.rationale
 
 
 def test_generate_protocol_none_minimal():
@@ -64,4 +64,4 @@ def test_generate_protocol_none_minimal():
     )
     assert len(days) == 7
     for d in days:
-        assert "minimal" in d.rationale
+        assert "无需大幅调整" in d.rationale

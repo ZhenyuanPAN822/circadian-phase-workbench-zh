@@ -47,12 +47,12 @@ def test_fx_r1_high_confidence():
 
 def test_fx_e1_warns_on_missing_nights():
     out = _run("FX-E1")
-    assert any("nights" in w for w in out.warnings)
+    assert any("夜次" in w for w in out.warnings)
 
 
 def test_fx_e6_warns_on_only_three_nights():
     out = _run("FX-E6")
-    assert any("nights" in w for w in out.warnings)
+    assert any("夜次" in w for w in out.warnings)
 
 
 def test_fx_uc2_pre_shift_delay_direction():

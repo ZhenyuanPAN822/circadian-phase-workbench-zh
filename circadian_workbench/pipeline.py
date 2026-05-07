@@ -72,9 +72,9 @@ def run_pipeline(nights, chronotype, use_case, params=None, light_blocks=None, l
         params = {}
     warnings = []
     if not nights:
-        warnings.append("No sleep nights provided; using fallback DLMO ~22:00.")
+        warnings.append("未提供任何睡眠夜次,采用默认 DLMO 约 22:00。")
     if len(nights) < 5:
-        warnings.append(f"Only {len(nights)} nights provided; confidence reduced.")
+        warnings.append(f"仅提供了 {len(nights)} 个夜次,置信度相应降低。")
     phase = estimate_dlmo(nights, chronotype)
 
     # Determine protocol days and start date
@@ -98,7 +98,7 @@ def run_pipeline(nights, chronotype, use_case, params=None, light_blocks=None, l
     light_fn = light_function_from_blocks(light_blocks, start_date)
     final_state, stable, _ = integrate(initial, light_fn, total_hours=protocol_days_count * 24, dt=0.1)
     if not stable:
-        warnings.append("Oscillator integration flagged instability; output clipped.")
+        warnings.append("振荡器积分检测到不稳定,输出已截断。")
     predicted_end_dlmo = predicted_dlmo_from_state(final_state)
 
     # Generate protocol days
@@ -113,7 +113,7 @@ def run_pipeline(nights, chronotype, use_case, params=None, light_blocks=None, l
 
     # Persist warnings about scope
     if chronotype.meq_score < 28 or chronotype.meq_score > 78:
-        warnings.append("MEQ outside typical adult range; results conservative.")
+        warnings.append("MEQ 分数超出典型成人范围,结果偏保守。")
     return ProtocolOutput(
         use_case=use_case,
         phase_estimate=phase,

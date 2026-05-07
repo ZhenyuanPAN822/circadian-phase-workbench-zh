@@ -49,9 +49,9 @@ def render_timeline(protocol_output):
     # legend
     legend_y = TOP_PADDING + n * GRID_HEIGHT_PER_DAY + 25
     parts.append(f'<rect x="{LEFT_PADDING}" y="{legend_y}" width="20" height="14" class="bright" />')
-    parts.append(f'<text x="{LEFT_PADDING + 25}" y="{legend_y + 11}" class="legend">Bright light</text>')
-    parts.append(f'<rect x="{LEFT_PADDING + 130}" y="{legend_y}" width="20" height="14" class="avoid" />')
-    parts.append(f'<text x="{LEFT_PADDING + 155}" y="{legend_y + 11}" class="legend">Avoid light</text>')
+    parts.append(f'<text x="{LEFT_PADDING + 25}" y="{legend_y + 11}" class="legend">亮光</text>')
+    parts.append(f'<rect x="{LEFT_PADDING + 90}" y="{legend_y}" width="20" height="14" class="avoid" />')
+    parts.append(f'<text x="{LEFT_PADDING + 115}" y="{legend_y + 11}" class="legend">避光</text>')
     parts.append('</svg>')
     return ''.join(parts)
 
