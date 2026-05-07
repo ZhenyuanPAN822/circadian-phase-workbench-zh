@@ -1,0 +1,26 @@
+{
+  "id": "FX-R5",
+  "name": "post-trip-recovery",
+  "description": "7-day log just returned from east-bound 9-hour trip; irregular",
+  "tracker": "MANUAL",
+  "log": [
+    {"date": "2026-04-25", "sleep_onset": "21:00", "sleep_end": "04:00"},
+    {"date": "2026-04-26", "sleep_onset": "22:30", "sleep_end": "05:30"},
+    {"date": "2026-04-27", "sleep_onset": "23:00", "sleep_end": "06:30"},
+    {"date": "2026-04-28", "sleep_onset": "23:30", "sleep_end": "07:00"},
+    {"date": "2026-04-29", "sleep_onset": "23:45", "sleep_end": "07:30"},
+    {"date": "2026-04-30", "sleep_onset": "00:00", "sleep_end": "07:45"},
+    {"date": "2026-05-01", "sleep_onset": "23:50", "sleep_end": "07:35"}
+  ],
+  "chronotype": {
+    "wake_time_freedom": 3,
+    "alertness_first_half_hour": 2,
+    "evening_tiredness": 3,
+    "best_time_for_hard_work": 2,
+    "feel_best_time": 3
+  },
+  "use_case": "analyze_week",
+  "expected": {
+    "min_days": 7
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "FX-UC4",
+  "name": "pre-DST-spring",
+  "description": "Average adult preparing for DST spring-forward",
+  "tracker": "MANUAL",
+  "log": [
+    {"date": "2026-04-25", "sleep_onset": "23:30", "sleep_end": "07:30"},
+    {"date": "2026-04-26", "sleep_onset": "23:30", "sleep_end": "07:30"},
+    {"date": "2026-04-27", "sleep_onset": "23:30", "sleep_end": "07:30"},
+    {"date": "2026-04-28", "sleep_onset": "23:30", "sleep_end": "07:30"},
+    {"date": "2026-04-29", "sleep_onset": "23:30", "sleep_end": "07:30"},
+    {"date": "2026-04-30", "sleep_onset": "23:30", "sleep_end": "07:30"},
+    {"date": "2026-05-01", "sleep_onset": "23:30", "sleep_end": "07:30"}
+  ],
+  "chronotype": {
+    "wake_time_freedom": 3,
+    "alertness_first_half_hour": 2,
+    "evening_tiredness": 3,
+    "best_time_for_hard_work": 2,
+    "feel_best_time": 3
+  },
+  "use_case": "pre_dst",
+  "params": {"spring_forward": true},
+  "expected": {
+    "min_days": 7
+  }
+}

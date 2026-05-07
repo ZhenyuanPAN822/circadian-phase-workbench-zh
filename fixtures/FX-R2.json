@@ -1,0 +1,27 @@
+{
+  "id": "FX-R2",
+  "name": "night-owl-stable",
+  "description": "Stable night-owl with low variance",
+  "tracker": "MANUAL",
+  "log": [
+    {"date": "2026-04-25", "sleep_onset": "01:30", "sleep_end": "09:30"},
+    {"date": "2026-04-26", "sleep_onset": "01:35", "sleep_end": "09:25"},
+    {"date": "2026-04-27", "sleep_onset": "01:40", "sleep_end": "09:35"},
+    {"date": "2026-04-28", "sleep_onset": "01:25", "sleep_end": "09:30"},
+    {"date": "2026-04-29", "sleep_onset": "01:30", "sleep_end": "09:40"},
+    {"date": "2026-04-30", "sleep_onset": "01:45", "sleep_end": "09:30"},
+    {"date": "2026-05-01", "sleep_onset": "01:30", "sleep_end": "09:35"}
+  ],
+  "chronotype": {
+    "wake_time_freedom": 1,
+    "alertness_first_half_hour": 1,
+    "evening_tiredness": 1,
+    "best_time_for_hard_work": 1,
+    "feel_best_time": 1
+  },
+  "use_case": "analyze_week",
+  "expected": {
+    "min_days": 7,
+    "confidence_at_least": "MEDIUM"
+  }
+}

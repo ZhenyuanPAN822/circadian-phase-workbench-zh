@@ -1,0 +1,22 @@
+{
+  "id": "FX-E6",
+  "name": "only-three-nights",
+  "description": "Only 3 nights provided; mechanism warns",
+  "tracker": "MANUAL",
+  "log": [
+    {"date": "2026-04-29", "sleep_onset": "23:30", "sleep_end": "07:30"},
+    {"date": "2026-04-30", "sleep_onset": "23:50", "sleep_end": "07:20"},
+    {"date": "2026-05-01", "sleep_onset": "23:35", "sleep_end": "07:35"}
+  ],
+  "chronotype": {
+    "wake_time_freedom": 3,
+    "alertness_first_half_hour": 2,
+    "evening_tiredness": 3,
+    "best_time_for_hard_work": 2,
+    "feel_best_time": 3
+  },
+  "use_case": "analyze_week",
+  "expected": {
+    "warnings_contains": "nights"
+  }
+}

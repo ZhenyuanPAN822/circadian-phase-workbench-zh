@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "circadian-phase-workbench"
+version = "0.1.0"
+description = "Local-first circadian phase tool: sleep log + chronotype quiz -> timed light/dark protocol with citations."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Personal Circadian Phase Workbench Contributors" }]
+keywords = [
+    "circadian-rhythm",
+    "jet-lag",
+    "shift-work",
+    "chronotype",
+    "dlmo",
+    "kronauer",
+    "phase-response-curve",
+    "sleep",
+    "biohacking",
+    "light-therapy",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+circadian-workbench = "app:main"
+
+[tool.setuptools.packages.find]
+include = ["circadian_workbench*"]

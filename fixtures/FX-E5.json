@@ -1,0 +1,24 @@
+{
+  "id": "FX-E5",
+  "name": "very-short-sleep-week",
+  "description": "Average 4.5h sleep; outside healthy adult assumption",
+  "tracker": "MANUAL",
+  "log": [
+    {"date": "2026-04-25", "sleep_onset": "01:00", "sleep_end": "05:30"},
+    {"date": "2026-04-26", "sleep_onset": "01:30", "sleep_end": "06:00"},
+    {"date": "2026-04-27", "sleep_onset": "00:30", "sleep_end": "05:00"},
+    {"date": "2026-04-28", "sleep_onset": "01:00", "sleep_end": "05:30"},
+    {"date": "2026-04-29", "sleep_onset": "01:30", "sleep_end": "06:00"},
+    {"date": "2026-04-30", "sleep_onset": "01:00", "sleep_end": "05:30"},
+    {"date": "2026-05-01", "sleep_onset": "01:00", "sleep_end": "05:30"}
+  ],
+  "chronotype": {
+    "wake_time_freedom": 2,
+    "alertness_first_half_hour": 2,
+    "evening_tiredness": 2,
+    "best_time_for_hard_work": 2,
+    "feel_best_time": 2
+  },
+  "use_case": "analyze_week",
+  "expected": {}
+}

@@ -1,0 +1,27 @@
+{
+  "id": "FX-R1",
+  "name": "early-bird-stable",
+  "description": "Stable early-bird with low variance",
+  "tracker": "MANUAL",
+  "log": [
+    {"date": "2026-04-25", "sleep_onset": "22:30", "sleep_end": "06:30"},
+    {"date": "2026-04-26", "sleep_onset": "22:35", "sleep_end": "06:25"},
+    {"date": "2026-04-27", "sleep_onset": "22:40", "sleep_end": "06:35"},
+    {"date": "2026-04-28", "sleep_onset": "22:25", "sleep_end": "06:30"},
+    {"date": "2026-04-29", "sleep_onset": "22:30", "sleep_end": "06:40"},
+    {"date": "2026-04-30", "sleep_onset": "22:45", "sleep_end": "06:30"},
+    {"date": "2026-05-01", "sleep_onset": "22:30", "sleep_end": "06:35"}
+  ],
+  "chronotype": {
+    "wake_time_freedom": 5,
+    "alertness_first_half_hour": 4,
+    "evening_tiredness": 5,
+    "best_time_for_hard_work": 4,
+    "feel_best_time": 5
+  },
+  "use_case": "analyze_week",
+  "expected": {
+    "min_days": 7,
+    "confidence_at_least": "MEDIUM"
+  }
+}
